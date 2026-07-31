@@ -1,0 +1,1 @@
+Mở index.html hoặc tải toàn bộ thư mục lên GitHub Pages/Netlify.
